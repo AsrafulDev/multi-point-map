@@ -44,7 +44,7 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'center_lat',
             [
                 'label' => __( 'Center Latitude', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::TEXT,
+                'type' => Controls_Manager::TEXT,
                 'default' => '23.752996',
             ]
         );
@@ -53,7 +53,7 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'center_lng',
             [
                 'label' => __( 'Center Longitude', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::TEXT,
+                'type' => Controls_Manager::TEXT,
                 'default' => '90.391797',
             ]
         );
@@ -62,7 +62,7 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'zoom',
             [
                 'label' => __( 'Zoom', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::NUMBER,
+                'type' => Controls_Manager::NUMBER,
                 'default' => 16,
                 'min' => 1,
                 'max' => 22,
@@ -77,13 +77,13 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             [ 'label' => __( 'Map Points', 'multi-point-map' ) ]
         );
 
-        $repeater = new \Elementor\Repeater();
+        $repeater = new Repeater();
 
         $repeater->add_control(
             'point_title',
             [
                 'label' => __( 'Title', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::TEXT,
+                'type' => Controls_Manager::TEXT,
                 'default' => __( 'New Point', 'multi-point-map' ),
             ]
         );
@@ -92,7 +92,7 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'point_lat',
             [
                 'label' => __( 'Latitude', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::TEXT,
+                'type' => Controls_Manager::TEXT,
                 'default' => '23.752996',
             ]
         );
@@ -101,7 +101,7 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'point_lng',
             [
                 'label' => __( 'Longitude', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::TEXT,
+                'type' => Controls_Manager::TEXT,
                 'default' => '90.391797',
             ]
         );
@@ -110,7 +110,7 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'point_description',
             [
                 'label' => __( 'Description (HTML allowed)', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::WYSIWYG,
+                'type' => Controls_Manager::WYSIWYG,
                 'default' => '',
                 'placeholder' => __( 'Enter description for the marker popup', 'multi-point-map' ),
             ]
@@ -120,7 +120,7 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'point_icon',
             [
                 'label' => __( 'Marker Icon (optional)', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::MEDIA,
+                'type' => Controls_Manager::MEDIA,
                 'default' => [ 'url' => '' ],
             ]
         );
@@ -129,14 +129,14 @@ class MPM_Multi_Point_Map_Widget extends \Elementor\Widget_Base {
             'points_list',
             [
                 'label' => __( 'Points', 'multi-point-map' ),
-                'type' => \Elementor\Controls_Manager::REPEATER,
+                'type' =>  Controls_Manager::REPEATER,
                 'fields' => $repeater->get_controls(),
                 'default' => [
                     [
-                        'point_title' => __( 'JB Auto (main)', 'multi-point-map' ),
+                        'point_title' => __( 'Auto (main)', 'multi-point-map' ),
                         'point_lat' => '23.752996',
                         'point_lng' => '90.391797',
-                        'point_description' => '<strong>JB Auto (main)</strong><br>জেবি অটো (মেইন)',
+                        'point_description' => '<strong>Auto (main)</strong><br> অটো (মেইন)',
                     ],
                     [
                         'point_title' => 'WASA Bhaban',
